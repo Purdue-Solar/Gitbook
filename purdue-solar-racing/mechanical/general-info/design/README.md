@@ -1,6 +1,0 @@
----
-icon: file-cad
----
-
-# Design
-

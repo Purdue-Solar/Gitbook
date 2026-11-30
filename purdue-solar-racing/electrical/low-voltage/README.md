@@ -1,6 +1,0 @@
----
-icon: bolt
----
-
-# Low Voltage
-
