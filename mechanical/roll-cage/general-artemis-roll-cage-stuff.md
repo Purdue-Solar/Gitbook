@@ -57,3 +57,7 @@ The front roll bars shall be positioned far enough in front of the driver's head
 
 ![](<../../.gitbook/assets/image (1) (1) (2).png>)\
 Shear mounting ideas
+
+General Material Properties: (includes properties for FEA purposes and costs, used Grade 9 Titanium Alloy previously and are used Docol R8 HSS for 2027)
+<img width="2716" height="718" alt="image" src="https://github.com/user-attachments/assets/77b8d61b-e99f-447b-843d-40cd8fc7f7dd" />
+
