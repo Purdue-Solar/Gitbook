@@ -165,6 +165,11 @@
 * [Marketing](operations/marketing/README.md)
   * [Community Outreach](operations/marketing/community-outreach.md)
   * [Student Events](operations/marketing/student-events.md)
+* [Logistics](operations/logistics/README.md)
+  * [Drive Access Bot](operations/logistics/drive-access-bot/README.md)
+    * [Using the Bot](operations/logistics/drive-access-bot/using-the-bot.md)
+    * [How It Works](operations/logistics/drive-access-bot/how-it-works.md)
+    * [Maintaining the Bot](operations/logistics/drive-access-bot/maintaining-the-bot.md)
 
 ***
 
