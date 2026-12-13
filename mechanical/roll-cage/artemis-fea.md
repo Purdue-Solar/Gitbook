@@ -57,6 +57,7 @@ Combined Loading Front Loading: **2.14** Safety Factor
 
 5g Sideways 30 deg Rear Loading: **1.80** Safety Factor
 
+
 <figure><img src="../../.gitbook/assets/image (72).png" alt="" width="550"><figcaption></figcaption></figure>
 
 Combined Rear Loading: **1.81** Safety Factor
@@ -64,3 +65,22 @@ Combined Rear Loading: **1.81** Safety Factor
 <figure><img src="../../.gitbook/assets/image (73).png" alt="" width="519"><figcaption></figcaption></figure>
 
 </details>
+
+<details>
+<summary>Preliminary Redesign FEA</summary>
+
+ 
+* For our 2027 Artemis redesigns, we focused on making the roll cage attachment point flat by adding mounting blocks for where the roll cage attached to the chassis.
+* Constraints used for this FEA was fixed at the bottom of the front and back mounts.
+* For the future, we are working on bolt and compression constraints to better simulate the stresses on the bolts and chassis.
+* Below is FEA done on the roll cage if flat mounts were used instead of slanted mounts. The stress prior was 850 MPa, but now is 670 MPa for flat mounts.
+
+<img width="794" height="784" alt="image" src="https://github.com/user-attachments/assets/f26787a1-699d-43c1-9566-4c15df50a7bb" />
+
+* Additional FEA for flat mounts plus the mounting blocks will be added in future.
+
+</details>
+
+
+
+
