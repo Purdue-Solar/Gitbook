@@ -4,7 +4,7 @@ description: >-
   difference of the pushrod.
 ---
 
-# Designing
+# Ideas
 
 ## Change from Lux
 

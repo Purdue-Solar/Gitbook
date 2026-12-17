@@ -39,7 +39,7 @@ _These are things you want to have before starting the steering design._
 * Front suspension geometry and hardpoints are set. For Artemis, I began the steering design with finalized hardpoints for the double wishbone front suspension.
 * Wireframe model containing wheel locations, front suspension hardpoints, wishbone lengths, and kingpin axis
 
-<div align="left"><figure><img src="../../../../.gitbook/assets/image (103) (1).png" alt="" width="382"><figcaption><p>The front suspension wireframe model should look something like this.</p></figcaption></figure></div>
+<div align="left"><figure><img src="../../../../.gitbook/assets/image (123).png" alt="" width="382"><figcaption><p>The front suspension wireframe model should look something like this.</p></figcaption></figure></div>
 
 #### Priority 1: How to Design for Ackermann Steering
 

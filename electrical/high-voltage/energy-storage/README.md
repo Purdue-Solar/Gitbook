@@ -50,8 +50,6 @@ Battery hardware:<br>
 
 <img src="../../../.gitbook/assets/unknown (1).jpeg" alt="" height="429.8613861386139" width="321">
 
-&#x20;
-
 <img src="../../../.gitbook/assets/unknown (3).jpeg" alt="" height="234" width="280">
 
 Radlocks RL9036-101 radloks - M4 (get M4 nuts)\
