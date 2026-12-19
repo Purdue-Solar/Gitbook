@@ -57,3 +57,21 @@ The front roll bars shall be positioned far enough in front of the driver's head
 
 ![](<../../.gitbook/assets/image (1) (1) (2).png>)\
 Shear mounting ideas
+
+General Material Properties: (includes properties for FEA purposes and costs, used Grade 9 Titanium Alloy previously and are used Docol R8 HSS for 2027)
+<img width="2716" height="718" alt="image" src="https://github.com/user-attachments/assets/77b8d61b-e99f-447b-843d-40cd8fc7f7dd" />
+
+For our 2027 Artemis new roll cage, we are using Docol R8 HSS for the following reasons:
+- Higher tensile and yield strength.
+- Lower cost than titanium.
+- Easier to weld than titanium because of smaller HAZ and smaller carbon percentage.
+
+Docol R8 HSS Welding Process (if we weld in-house):
+- <0.15% carbon, less affected by haz
+- TIG or MAG, TIG welding available at BIDC
+- Filling: AWS A5.28 ER80X.-X or ASW A5.28 ER110X.-X
+- Preheat: Not needed
+- Post-weld: No heat-treatment should be done, characteristics of weld-zone are similar to parent material. Heat-treatment might actually change its properties.
+- Cooling: Cool in air, don’t quench, make sure to keep heat-input low to reduce HAZ during weld
+
+
