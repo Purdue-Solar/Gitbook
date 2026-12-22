@@ -1,2 +1,0 @@
-# Hardpoint Brackets
-

@@ -1,9 +1,13 @@
-# Manufacturing and Assembly
+---
+description: in-progress
+---
 
-* awful wishbone bore tolerances (use upper wishbone joint doc to write this section), later easy at me shop
-* frustum pointy
-* attempted to make most (aluminum) parts in Bechtel, ran into a bottleneck with squaring stock and checking off CAM + documentation
-* timeline:
+# Components & Manufacturing
+
+* Awful wishbone bore tolerances (use upper wishbone joint doc to write this section), later easy at Me Shop
+* Frustum Pointy
+* Attempted to make most (aluminum) parts in Bechtel, ran into a bottleneck with squaring stock and checking off CAM + documentation
+* Timeline:
   * manufacturing year started late, freshmen finished onboarding then were assigned FEA for gate 4 (which shouldn't have existed)
   * after gate 4 is when general members were each assigned parts to make CAM for, with the idea that they'd keep a doc explaining it and once they'd finished both CAM and documentation they could get checked off and go make the part in Bechtel
   * Bechtel's process is getting an appointment for a consultation, where you get CAM checked and then a reservation made, and then you show up at your reservation with your (squared) stock

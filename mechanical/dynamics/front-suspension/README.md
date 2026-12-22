@@ -8,7 +8,7 @@ Front suspension most often uses a double wishbone design. The alternative is us
 
 necessary background info:
 
-* <mark style="color:$danger;">fore/aft</mark>
+* <mark style="color:$danger;">Fore/Aft</mark>
 
 Front suspension is the subsystem responsible for connecting the vehicle's front wheels to the vehicle's frame. In the context of a solar cars, the front suspension must reliably connect the vehicle's two front wheels to the chassis while enabling steering through the use of tie rods. Additionally, the front suspension must be able to support a brake rotor on each front wheel to allow the car to properly brake. Front Suspension should seek to maximize Stiffness, Stability, and Efficiency.
 

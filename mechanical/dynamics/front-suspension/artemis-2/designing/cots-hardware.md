@@ -1,2 +1,0 @@
-# COTS Hardware
-

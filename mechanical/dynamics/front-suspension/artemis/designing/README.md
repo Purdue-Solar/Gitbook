@@ -4,25 +4,25 @@ description: >-
   difference of the pushrod.
 ---
 
-# Ideas
+# Design
 
-## Change from Lux
+## Changes from Lux
 
-* improve serviceability and adjustability
-  * being able to physically assemble and repair more easily
-  * being able to change control arm angles
-* started using Lotus Shark, a suspension modeling software that is very old and one should not be able to download it (but one can from the right reddit post)
-  * this helped with tuning suspension geometry and reducing camber gain
-* intro of chamfered chassis in order to have pushrod mounted on the corner of the chassis
-* gas shocks new
-* trying to avoid pushrod buckling or any rod buckling, or bottom out or binding
+* Improve serviceability and adjustability
+  * Being able to physically assemble and repair more easily
+  * Being able to change control arm angles
+* Started using Lotus Shark, a suspension modeling software that is very old and one should not be able to download it (but one can from the right reddit post)
+  * This helped with tuning suspension geometry and reducing camber gain
+* Intro of chamfered chassis in order to have pushrod mounted on the corner of the chassis
+* Gas shocks new
+* Trying to avoid pushrod buckling or any rod buckling, or bottom out or binding
 
 ## Specific Topics
 
 ### Hub Nut
 
-* wheel hub nut almost fell off Lux and therefore wheel almost fell off during the race, which the driver heard and saved the car by insisting on stopping to check it
-* hub nut Artemis planned to be torqued down properly to 120 ft-lbs with a socket, and then stick a large 1/8" R-clip through it and the hub
+* Wheel hub nut almost fell off Lux and therefore wheel almost fell off during the race, which the driver heard and saved the car by insisting on stopping to check it
+* Hub nut Artemis planned to be torqued down properly to 120 ft-lbs with a socket, and then stick a large 1/8" R-clip through it and the hub
 
 \[insert how the shock delaminated cuz of the big ol bending moment, and other considerations with pushrod]
 
