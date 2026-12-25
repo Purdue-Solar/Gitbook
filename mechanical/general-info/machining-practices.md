@@ -12,8 +12,8 @@ icon: hammer
 
 ## CNC Machining
 
-* physical description of how machining works
 * tool like an endmill spins and cuts into a piece of metal
+* 3-axis moves in x, y, and z whereas 5-axis can do angles
 
 ## Design for Manufacturability (DFM)
 
@@ -23,6 +23,3 @@ icon: hammer
 ## 3D-Printing
 
 * additive manufacturing - mostly interiors knowledge wuh woh
-
-
-

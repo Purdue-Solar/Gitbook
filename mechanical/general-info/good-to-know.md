@@ -23,7 +23,7 @@ Fore refers to the direction towards the front of the car longitudinally. If the
 
 #### Stock
 
-Stock refers to un-machined material. This might be a cylinder of aluminum, or a chunk of bronze, or a cube of steel, or whatever.
+Stock refers to un-machined material. This might be a cylinder of aluminum, or a chunk of bronze, or a cube of steel, etc.
 
 #### Finite Element Analysis
 
